@@ -26,4 +26,4 @@ jobs:
 
     - name: Executar testes com cobertura
       run: |
-        pytest --verbose --cov=src --cov-report=term-missing --cov-fail-under=70
+        PYTHONPATH=. python -m pytest --verbose --cov=src --cov-report=term-missing --cov-fail-under=70
